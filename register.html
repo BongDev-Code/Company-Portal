@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Register - Company Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 id="company-name">Your Company Name</h1>
+            <nav>
+                <a href="index.html" style="color:#fff; text-decoration:underline;">&larr; Back to Main</a>
+            </nav>
+        </div>
+    </header>
+    <nav class="main-nav">
+        <div class="container nav-btn-group">
+            <a href="employee-register.html" class="nav-btn">Register Employee</a>
+            <a href="employee-login.html" class="nav-btn">Employee Login</a>
+            <a href="help.html" class="nav-btn">Help</a>
+        </div>
+    </nav>
+    <main>
+        <section class="attendance-section">
+            <h2>Full Attendance Register</h2>
+            <div class="register-table-container">
+                <table id="full-register-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Name</th>
+                            <th>Clock In</th>
+                            <th>Clock Out</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Entries will be dynamically inserted here -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Your Company Name. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="register.js"></script>
+</body>
+</html> 

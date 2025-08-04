@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Portal - Attendance Register</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 id="company-name">Your Company Name</h1>
+            <div id="datetime">
+                <span id="current-date">Date</span> |
+                <span id="current-time">Time</span>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="attendance-section">
+            <h2>Employee Attendance</h2>
+            <div class="attendance-actions">
+                <input type="text" id="employee-name" placeholder="Enter your name">
+                <button id="clock-in-btn">Clock In</button>
+                <button id="clock-out-btn">Clock Out</button>
+            </div>
+            <div class="register-table-container">
+                <h3>Today's Register</h3>
+                <table id="register-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Clock In</th>
+                            <th>Clock Out</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Entries will be dynamically inserted here -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <div style="display: flex; justify-content: center; margin: 2rem 0;">
+        <a href="register.html" class="nav-btn">View Full Register</a>
+    </div>
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Your Company Name. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html> 

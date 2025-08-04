@@ -1,0 +1,157 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7fa;
+    margin: 0;
+    color: #222;
+}
+
+header {
+    background: #1a73e8;
+    color: #fff;
+    padding: 1.5rem 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+#company-name {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+#datetime {
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.attendance-section {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    padding: 2rem;
+}
+
+.attendance-section h2 {
+    margin-top: 0;
+    color: #1a73e8;
+}
+
+.attendance-actions {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+#employee-name {
+    flex: 1;
+    padding: 0.6rem 1rem;
+    border: 1px solid #cfd8dc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+button {
+    background: #1a73e8;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 0.6rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #1761c7;
+}
+
+.register-table-container {
+    margin-top: 1.5rem;
+}
+
+#register-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fafbfc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+
+#register-table th, #register-table td {
+    padding: 0.8rem 1rem;
+    text-align: left;
+}
+
+#register-table th {
+    background: #e3f0fd;
+    color: #1a73e8;
+    font-weight: 600;
+}
+
+#register-table tbody tr:nth-child(even) {
+    background: #f4f7fa;
+}
+
+footer {
+    background: #1a73e8;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+
+footer .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.main-nav {
+    background: #e3f0fd;
+    padding: 1rem 0 0.5rem 0;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+
+.nav-btn-group {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.nav-btn {
+    background: #1a73e8;
+    color: #fff;
+    padding: 0.7rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+    transition: background 0.2s, box-shadow 0.2s;
+    border: none;
+    display: inline-block;
+}
+
+.nav-btn:hover {
+    background: #1761c7;
+    box-shadow: 0 2px 8px rgba(26,115,232,0.10);
+} 

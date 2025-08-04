@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help - Company Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 id="company-name">Your Company Name</h1>
+            <nav>
+                <a href="register.html" style="color:#fff; text-decoration:underline;">&larr; Back to Register</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="attendance-section">
+            <h2>Help & Support</h2>
+            <div style="margin-bottom:1.5rem;">
+                <h3>Frequently Asked Questions</h3>
+                <ul>
+                    <li><strong>How do I clock in?</strong> Enter your name on the main page and click 'Clock In'.</li>
+                    <li><strong>How do I clock out?</strong> Enter your name and click 'Clock Out'.</li>
+                    <li><strong>How do I register as a new employee?</strong> Click 'Register Employee' on the register page and fill out the form.</li>
+                    <li><strong>Who do I contact for support?</strong> See below.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact Support</h3>
+                <p>Email: <a href="mailto:support@yourcompany.com">support@yourcompany.com</a></p>
+                <p>Phone: +1 (555) 123-4567</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Your Company Name. All rights reserved.</p>
+        </div>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html> 
